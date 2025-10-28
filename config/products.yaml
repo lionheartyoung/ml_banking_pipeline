@@ -1,0 +1,88 @@
+products:
+  business_checking:
+    description: "Business Checking Account Propensity Model"
+    target_variable: "has_business_checking"
+    queries:
+      training_data: "queries/business_checking_training.sql"
+      scoring_data: "queries/business_checking_scoring.sql"
+    model_type: "classification"
+    evaluation_metrics:
+      - "auc"
+      - "precision"
+      - "recall"
+      - "f1"
+
+  credit_card:
+    description: "Credit Card Propensity Model"
+    target_variable: "has_credit_card"
+    queries:
+      training_data: "queries/credit_card_training.sql"
+      scoring_data: "queries/credit_card_scoring.sql"
+    model_type: "classification"
+    evaluation_metrics:
+      - "auc"
+      - "precision"
+      - "recall"
+      - "f1"
+
+  commercial_loan:
+    description: "Commercial Loan Propensity Model"
+    target_variable: "has_commercial_loan"
+    queries:
+      training_data: "queries/commercial_loan_training.sql"
+      scoring_data: "queries/commercial_loan_scoring.sql"
+    model_type: "classification"
+    evaluation_metrics:
+      - "auc"
+      - "precision"
+      - "recall"
+      - "f1"
+
+  wires:
+    description: "Wire Transfer Service Propensity Model"
+    target_variable: "uses_wires"
+    queries:
+      training_data: "queries/wires_training.sql"
+      scoring_data: "queries/wires_scoring.sql"
+    model_type: "classification"
+    evaluation_metrics:
+      - "auc"
+      - "precision"
+      - "recall"
+
+  rdc:
+    description: "Remote Deposit Capture Propensity Model"
+    target_variable: "uses_rdc"
+    queries:
+      training_data: "queries/rdc_training.sql"
+      scoring_data: "queries/rdc_scoring.sql"
+    model_type: "classification"
+    evaluation_metrics:
+      - "auc"
+      - "precision"
+      - "recall"
+
+  positive_pay:
+    description: "Positive Pay Service Propensity Model"
+    target_variable: "uses_positive_pay"
+    queries:
+      training_data: "queries/positive_pay_training.sql"
+      scoring_data: "queries/positive_pay_scoring.sql"
+    model_type: "classification"
+    evaluation_metrics:
+      - "auc"
+      - "precision"
+      - "recall"
+
+  ach:
+    description: "ACH Service Propensity Model"
+    target_variable: "uses_ach"
+    queries:
+      training_data: "queries/ach_training.sql"
+      scoring_data: "queries/ach_scoring.sql"
+    model_type: "classification"
+    evaluation_metrics:
+      - "auc"
+      - "precision"
+      - "recall"
+      - "f1"

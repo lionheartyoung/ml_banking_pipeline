@@ -1,0 +1,23 @@
+# Database configuration template
+# Update with your actual database credentials
+
+database:
+  type: "postgresql"  # postgresql, mysql, sqlserver, oracle, snowflake
+  host: "localhost"
+  port: 5432
+  database: "banking_db"
+  schema: "analytics"
+  username: "${DB_USERNAME}"  # Use environment variables for sensitive data
+  password: "${DB_PASSWORD}"
+
+  # Connection pool settings
+  pool_size: 5
+  max_overflow: 10
+  pool_timeout: 30
+
+  # Query settings
+  query_timeout: 300  # seconds
+  fetch_size: 10000
+
+# Alternative: Use connection string
+# connection_string: "${DATABASE_URL}"
